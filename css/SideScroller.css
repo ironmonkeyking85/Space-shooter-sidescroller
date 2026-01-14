@@ -1,0 +1,30 @@
+body{
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    font-family: system-ui, sans-serif;
+    color: white;
+    overflow: hidden;
+}
+
+.game-container{
+    position: absolute;
+    top: 25%;
+    left: 25%;
+    background-color: black;
+    width: 640px;
+    height: 320px;
+    overflow: hidden;
+}
+
+canvas{
+    image-rendering: pixelated;
+}
+.ui{
+    position: absolute;
+    display: flex;
+    justify-content: space-between;
+    font-size: 1.3rem;
+    pointer-events: none;
+    z-index: 10;
+}
