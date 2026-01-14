@@ -1,11 +1,28 @@
+@font-face{
+    font-family: "Pixelated Elegance";
+    src:url('/assets/Fonts/pixelfont.woff2') format("woff2"), 
+        url('/assets/Fonts/pixelfont.woff') format("woff"),
+        url('/assets/Fonts/PixelatedElegance.ttf') format("truetype");  
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
 body{
     margin: 0;
     padding: 0;
     height: 100vh;
-    font-family: system-ui, sans-serif;
+    font-family: 'Pixelated Elegance', 'Courier New', Courier, monospace !important;
+    line-height: 1.2;
     color: white;
     overflow: hidden;
+    image-rendering: pixelated;
+    -webkit-font-smoothing: none;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: geometricPrecision; 
 }
+
+
 
 .game-container{
     position: absolute;
@@ -15,16 +32,45 @@ body{
     width: 640px;
     height: 320px;
     overflow: hidden;
+    cursor: none; 
 }
 
 canvas{
     image-rendering: pixelated;
 }
 .ui{
-    position: absolute;
+    position: relative;
     display: flex;
     justify-content: space-between;
-    font-size: 1.3rem;
+    padding: 10px 0 0px 20px;
+    font-size: 0.8rem;
     pointer-events: none;
     z-index: 10;
 }
+
+#shield-label{
+   
+}
+
+#ships-label{
+    padding-left: 20px;
+}
+
+#score-label{
+    padding-left: 250px;
+}
+
+#grow-screen{
+    position: relative;
+    font-size: 0.5rem;
+    transform: translate(-380px, 280px);
+}
+
+#shrink-screen{
+    display: none;
+    position: relative;
+    font-size: 0.5rem;
+    transform: translate(-380px, 280px);
+}
+
+
